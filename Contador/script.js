@@ -27,3 +27,10 @@ botaoClique.addEventListener("click", function () {
   cliques = cliques + 1;
   atualizarTela();
 });
+
+
+// 5. Quando clicar em zerar, volta para 0
+botaoZerar.addEventListener("click", function () {
+  cliques = 0;
+  atualizarTela();
+});
